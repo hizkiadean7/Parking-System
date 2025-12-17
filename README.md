@@ -1,4 +1,4 @@
-# Sistem Parkir Hizkia Dean Andreas - Intern Test 2025
+# Sistem Parkir Laravel + MySQL
 
 Aplikasi manajemen parkir berbasis web yang dibangun menggunakan **Laravel**. Sistem ini mencakup fitur operasional parkir (masuk/keluar) dan fitur pelaporan admin dengan perhitungan tarif flat.
 
